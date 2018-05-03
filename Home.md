@@ -9,9 +9,9 @@
 * Need touchID to access page(Only works with iOS devices)
 * Allows user to open safe bank websites in system browsers
 
-## Expense:
+## Expense page:
 * Enter notes to keep track of money or bills
 * Will keep every note you make safe
 
-## Calculator:
+## Calculator page:
 * basic calculator
